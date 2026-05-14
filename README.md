@@ -78,8 +78,6 @@ business-model-evaluation/
 
 由獨立 LLM grader（從使用者角度評）+ blind comparator（不知道哪個是 with-skill）評分。
 
-### Iteration 2（最終）
-
 | 評分方式 | with-skill | baseline |
 |---|---|---|
 | 獨立 grader 整體評分 | **5.00 / 5** | 3.80 / 5 |
@@ -93,21 +91,7 @@ business-model-evaluation/
 - Specificity（具體證據）: +0.40
 - Actionability（下一步明確度）: -1.20 ←唯一弱項，是設計取捨
 
-### Iteration 1（修訂前）
-
-| 指標 | 結果 |
-|---|---|
-| Blind A/B | 0 勝 3 敗 2 平 |
-| 主要問題 | 純訪談節奏，使用者讀完不知道下一步 |
-
-→ 這個發現驅動了 iter-2 的修訂：每輪先給判斷再丟問題。
-
 詳細的所有對照、評分、reasoning 在 `eval-evidence/`。
-
-## 開發過程的兩個學到的事
-
-1. **Skill 評分不能自評自打分**。設計者用「從 SKILL.md 衍生的 rubric」評自己的 skill，會嚴重高估。自評 95% vs 35%（+60%），blind comparator 實測 0 勝 3 敗 2 平。永遠至少跑一次 blind A/B。
-2. **對話式 skill 不能只丟問題就停**。CLI / chat 使用者多半看一次就離開，純訪談節奏對他們價值很低。每一輪都要先給判斷再進問題，Phase 1 必須是 self-contained 可帶走的診斷。
 
 ## License
 
