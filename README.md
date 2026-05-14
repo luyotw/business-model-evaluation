@@ -1,15 +1,17 @@
 # business-model-evaluation
 
-> A Claude skill that interviews you about your startup idea like a calm, experienced VC partner — and refuses to flatter you.
-> 一個會像冷靜的 VC partner 訪談你商業 idea 的 Claude skill，不會順著你的毛摸。
+> An agent skill that interviews you about your startup idea like a calm, experienced VC partner — and refuses to flatter you.
+> 一個會像冷靜的 VC partner 訪談你商業 idea 的 agent skill，不會順著你的毛摸。
 
-**English TL;DR**: Drop your startup idea into Claude with this skill installed and you'll get an opening diagnosis (core bet + top 3 risks + verdict-lite) followed by a multi-round, past-behavior-only interview. Built on Lean Canvas, a16z/YC checklist, JTBD, and unit-economics frameworks. Independently graded **5/5** vs baseline Claude on five test cases, **4/5 wins** in blind A/B comparisons.
+**English TL;DR**: Drop your startup idea into an agent with this skill installed and you'll get an opening diagnosis (core bet + top 3 risks + verdict-lite) followed by a multi-round, past-behavior-only interview. Built on Lean Canvas, a16z/YC checklist, JTBD, and unit-economics frameworks. Independently graded **5/5** vs baseline on five test cases, **4/5 wins** in blind A/B comparisons.
+
+This is a **portable agent skill** — a `SKILL.md` plus reference files. It does not depend on any particular agent runtime; any agent framework that can load skill instructions and reference docs can use it.
 
 ---
 
 ## 這個 skill 做什麼
 
-把你正在想的 startup idea / business model 丟給套了這個 skill 的 Claude，它會：
+把你正在想的 startup idea / business model 丟給套了這個 skill 的 agent，它會：
 
 1. **複述**你的 idea，確認沒誤解
 2. 點出**核心 bet**（這個生意真正在賭什麼）
@@ -34,17 +36,18 @@
 
 ## 安裝
 
-把 `SKILL.md` 與 `references/` 整個資料夾放到你的 Claude skill 目錄。例：
+這個 skill 是純文字指令 + reference 檔，把 `SKILL.md` 與 `references/` 整個資料夾放到你的 agent 的 skill 目錄即可。不同 agent runtime 的 skill 目錄位置不同，請參考你所用 agent 的文件。
+
+通用作法：
 
 ```bash
-# Claude Code 全域 skills
-cp -r SKILL.md references evals ~/.claude/skills/business-model-evaluation/
-
-# 或 project 內 skills
-cp -r SKILL.md references evals ./your-project/.claude/skills/business-model-evaluation/
+# 複製 skill 本體到你的 agent skill 目錄
+cp -r SKILL.md references evals /path/to/your-agent/skills/business-model-evaluation/
 ```
 
-接著在 Claude 裡丟出你的 startup idea，skill 會自動觸發。也可以明確說「幫我評估這個商業模式」。
+安裝後，向 agent 丟出你的 startup idea，skill 會在描述的觸發情境下啟用。也可以明確說「幫我評估這個商業模式」。
+
+> `SKILL.md` 的 frontmatter `description` 欄位是觸發機制——agent 依此判斷何時載入這個 skill。
 
 ## 結構
 
@@ -70,8 +73,8 @@ business-model-evaluation/
 5 個測試案例：補習班 SaaS、indie 跨時區工具、AI 寵物醫療雙邊、上班族微習慣 app、AI 合約審閱（涵蓋 B2B SaaS / indie / marketplace / consumer / AI wrapper）。
 
 每個案例同時跑：
-- **with skill**：Claude 套用本 skill
-- **baseline**：Claude 預設行為（不帶任何 skill）
+- **with skill**：agent 套用本 skill
+- **baseline**：agent 預設行為（不帶任何 skill）
 
 由獨立 LLM grader（從使用者角度評）+ blind comparator（不知道哪個是 with-skill）評分。
 
@@ -103,7 +106,7 @@ business-model-evaluation/
 
 ## 開發過程的兩個學到的事
 
-1. **Skill 評分不能自評自打分**。設計者用「從 SKILL.md 衍生的 rubric」評自己的 skill，會嚴重高估。我自評 95% vs 35%（+60%），blind comparator 實測 0 勝 3 敗 2 平。永遠至少跑一次 blind A/B。
+1. **Skill 評分不能自評自打分**。設計者用「從 SKILL.md 衍生的 rubric」評自己的 skill，會嚴重高估。自評 95% vs 35%（+60%），blind comparator 實測 0 勝 3 敗 2 平。永遠至少跑一次 blind A/B。
 2. **對話式 skill 不能只丟問題就停**。CLI / chat 使用者多半看一次就離開，純訪談節奏對他們價值很低。每一輪都要先給判斷再進問題，Phase 1 必須是 self-contained 可帶走的診斷。
 
 ## License
