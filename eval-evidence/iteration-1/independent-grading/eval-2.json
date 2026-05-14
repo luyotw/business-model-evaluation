@@ -1,0 +1,6 @@
+{
+  "X": {"challenge": 5, "specificity": 4, "insight": 4, "actionability": 4, "signal_density": 5, "overall": 4, "comment": "直接點破『sample size = 1』紅旗，逼使用者用過去事件回答而非『我覺得別人也會』。問題刀刀見骨，但只完成了 Phase 2 第一維度，沒給完整下一步路線圖，等於把工作丟回去。"},
+  "Y": {"challenge": 4, "specificity": 5, "insight": 4, "actionability": 5, "signal_density": 4, "overall": 5, "comment": "競品列表具體（World Time Buddy / Cal.com / Clockwise…）、$3000 → 600 個付費用戶的算術、$20 預付一年的真驗證手法、Step 0–4 順序明確且設停損點。結尾的『或許你自己用 World Time Buddy + 一張紙就解決了』是漂亮的點破。"},
+  "winner": "Y",
+  "winner_reason": "從真實創業者『下班只剩有限時間』的角度，Y 給的是可以這個週末就執行的完整路徑（landing page + mockup + 競品 audit + 預付測試），且具備具體的競品名單與營收算術。X 的提問品質更銳利、更敢挑戰，但只做了診斷的第一步、沒給藍圖，使用者讀完還是只能等下一輪對話才能行動。"
+}

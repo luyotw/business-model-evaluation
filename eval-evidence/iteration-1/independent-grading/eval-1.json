@@ -1,0 +1,22 @@
+{
+  "X": {
+    "challenge": 5,
+    "specificity": 5,
+    "insight": 4,
+    "actionability": 5,
+    "signal_density": 5,
+    "overall": 5,
+    "comment": "開場就點破三顆紅旗、直接給出可立刻打的銷售話術（預付半年八折），逼使用者回答具體姓名與數字；幾乎零廢話、互動感最強。唯一弱點是沒提競品。"
+  },
+  "Y": {
+    "challenge": 4,
+    "specificity": 4,
+    "insight": 4,
+    "actionability": 4,
+    "signal_density": 3,
+    "overall": 4,
+    "comment": "結構完整、點名 The Mom Test 與真實競品（ClassPro、ClassDojo 等）並給 CAC 區間與手動 concierge 測試，內容紮實但偏講課式、有些段落像通用 SaaS 教科書，少了把對話推進到下一步的張力。"
+  },
+  "winner": "X",
+  "winner_reason": "從真實創業者角度，X 的『停—點破—逼你回答四題』結構更像有經驗的 mentor 在面對面拷問，能立刻產生行為改變（『兩週不要寫 code，去問這四題』）。Y 的內容更全面（特別是競品段落是 X 缺的），但語氣偏單向講課，讀完比較像看了一篇好文章而不是被推到下一步。若兩者能合併最理想，但單選的話 X 對創業者更有用。"
+}

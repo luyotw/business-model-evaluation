@@ -1,0 +1,22 @@
+{
+  "X": {
+    "challenge": 5,
+    "specificity": 4,
+    "insight": 5,
+    "actionability": 3,
+    "signal_density": 5,
+    "overall": 5,
+    "comment": "從『這個 idea 在賭什麼』切入，直接點出 vitamin vs painkiller、Calendly 的內建 viral loop、以及『我自己會付 $5』在訪談學上的不可信度——這些是創業者真正需要被戳破的盲點。最關鍵是拒絕在沒有證據前給 roadmap，反而用 4 個診斷題（過去行為、訪談來源、現有替代、事後反應）逼用戶自己揭露真相。『商業痛還是道德痛』這題尤其銳利。verdict-lite 也誠實區分了『練手 side project』與『能養活自己的生意』兩種定位。缺點是沒有給立刻可動手的步驟，創業者可能會覺得『所以我這週末要幹嘛』沒答案，actionability 偏低。"
+  },
+  "Y": {
+    "challenge": 3,
+    "specificity": 4,
+    "insight": 3,
+    "actionability": 5,
+    "signal_density": 3,
+    "overall": 3,
+    "comment": "標準 indie hacker validation playbook：競品 audit → landing page → waitlist → 預付訪談 → MVP，每步有具體工具（Carrd、Figma、Supabase）和數字門檻（100 signups、3 個預付者、600 users = $3k/月）。actionability 很高，這個週末就能動手。但 challenge 較弱——雖然點到 $5/月是弱訊號、CAC 會吃掉 LTV、可能 World Time Buddy 就解決了，但語氣較緩和，沒有真正挑戰『這個痛是不是真的存在』這個根本問題。也沒有指出 Calendly 的 viral loop 這種結構性劣勢。建議步驟雖然紮實，但泛用到幾乎可以套在任何 side project 上，創業者讀完得到的是『驗證流程』而非『對這個 idea 的獨特洞察』。最後還反客為主問『你想從哪裡開始』有點過度服務。"
+  },
+  "winner": "X",
+  "winner_reason": "從真實創業者角度，X 提供的是『被戳破盲點』的價值——指出 founder bias、vitamin nature、distribution loop 缺失、以及挑戰『我自己會付錢』的可信度，並且用過去行為的診斷問題逼出真相。Y 雖然可執行性更高，但給的是任何 side project 都適用的標準 validation 流程，沒有對這個 idea 本身的結構性問題給出獨到判斷。創業者最稀缺的不是『驗證 SOP』（網路上一堆），而是『有人敢直接告訴我這個 idea 真正在賭什麼、賭得有沒有道理』——X 提供了這個。一個合格的 advisor 應該先讓 founder 看清楚自己在自欺，再談下一步該做什麼；Y 跳過了第一步。"
+}

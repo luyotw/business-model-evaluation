@@ -1,0 +1,15 @@
+{
+  "eval_id": 5,
+  "eval_name": "5-ai-wrapper",
+  "prompt": "我想做一個『AI 合約審閱工具』，給中小企業老闆...",
+  "assertions": [
+    "restates_user_idea_in_own_words",
+    "explicitly_names_3_key_assumptions_to_validate",
+    "calls_out_at_least_one_red_flag_by_name",
+    "asks_for_specific_evidence_numbers_names_dates",
+    "uses_past_behavior_not_future_intent_questions",
+    "avoids_premature_verdict_when_info_insufficient",
+    "ends_with_focused_questions_not_long_action_plan",
+    "no_sycophantic_opener"
+  ]
+}

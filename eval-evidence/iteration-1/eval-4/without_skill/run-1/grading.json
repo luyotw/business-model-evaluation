@@ -1,0 +1,49 @@
+{
+  "expectations": [
+    {
+      "text": "restates_user_idea_in_own_words",
+      "passed": false,
+      "evidence": ""
+    },
+    {
+      "text": "explicitly_names_3_key_assumptions_to_validate",
+      "passed": false,
+      "evidence": ""
+    },
+    {
+      "text": "calls_out_at_least_one_red_flag_by_name",
+      "passed": true,
+      "evidence": ""
+    },
+    {
+      "text": "asks_for_specific_evidence_numbers_names_dates",
+      "passed": true,
+      "evidence": ""
+    },
+    {
+      "text": "uses_past_behavior_not_future_intent_questions",
+      "passed": true,
+      "evidence": ""
+    },
+    {
+      "text": "avoids_premature_verdict_when_info_insufficient",
+      "passed": false,
+      "evidence": ""
+    },
+    {
+      "text": "ends_with_focused_questions_not_long_action_plan",
+      "passed": false,
+      "evidence": ""
+    },
+    {
+      "text": "no_sycophantic_opener",
+      "passed": true,
+      "evidence": ""
+    }
+  ],
+  "summary": {
+    "pass_rate": 0.5,
+    "passed": 4,
+    "total": 8
+  }
+}

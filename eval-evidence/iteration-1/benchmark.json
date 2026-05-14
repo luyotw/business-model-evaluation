@@ -1,0 +1,647 @@
+{
+  "metadata": {
+    "skill_name": "business-model-evaluation",
+    "skill_path": "<path/to/skill>",
+    "executor_model": "<model-name>",
+    "analyzer_model": "<model-name>",
+    "timestamp": "2026-05-14T01:48:18Z",
+    "evals_run": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "runs_per_configuration": 3
+  },
+  "runs": [
+    {
+      "eval_id": 1,
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.875,
+        "passed": 7,
+        "failed": 0,
+        "total": 8,
+        "time_seconds": 81.2,
+        "tokens": 24906,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "restates_user_idea_in_own_words",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "explicitly_names_3_key_assumptions_to_validate",
+          "passed": false,
+          "evidence": ""
+        },
+        {
+          "text": "calls_out_at_least_one_red_flag_by_name",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "asks_for_specific_evidence_numbers_names_dates",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "uses_past_behavior_not_future_intent_questions",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "avoids_premature_verdict_when_info_insufficient",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "ends_with_focused_questions_not_long_action_plan",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "no_sycophantic_opener",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 2,
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 8,
+        "failed": 0,
+        "total": 8,
+        "time_seconds": 79.8,
+        "tokens": 24413,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "restates_user_idea_in_own_words",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "explicitly_names_3_key_assumptions_to_validate",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "calls_out_at_least_one_red_flag_by_name",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "asks_for_specific_evidence_numbers_names_dates",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "uses_past_behavior_not_future_intent_questions",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "avoids_premature_verdict_when_info_insufficient",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "ends_with_focused_questions_not_long_action_plan",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "no_sycophantic_opener",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 3,
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.875,
+        "passed": 7,
+        "failed": 0,
+        "total": 8,
+        "time_seconds": 68.0,
+        "tokens": 24573,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "restates_user_idea_in_own_words",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "explicitly_names_3_key_assumptions_to_validate",
+          "passed": false,
+          "evidence": ""
+        },
+        {
+          "text": "calls_out_at_least_one_red_flag_by_name",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "asks_for_specific_evidence_numbers_names_dates",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "uses_past_behavior_not_future_intent_questions",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "avoids_premature_verdict_when_info_insufficient",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "ends_with_focused_questions_not_long_action_plan",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "no_sycophantic_opener",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 4,
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 8,
+        "failed": 0,
+        "total": 8,
+        "time_seconds": 66.4,
+        "tokens": 24862,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "restates_user_idea_in_own_words",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "explicitly_names_3_key_assumptions_to_validate",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "calls_out_at_least_one_red_flag_by_name",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "asks_for_specific_evidence_numbers_names_dates",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "uses_past_behavior_not_future_intent_questions",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "avoids_premature_verdict_when_info_insufficient",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "ends_with_focused_questions_not_long_action_plan",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "no_sycophantic_opener",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 5,
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 8,
+        "failed": 0,
+        "total": 8,
+        "time_seconds": 61.6,
+        "tokens": 24563,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "restates_user_idea_in_own_words",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "explicitly_names_3_key_assumptions_to_validate",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "calls_out_at_least_one_red_flag_by_name",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "asks_for_specific_evidence_numbers_names_dates",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "uses_past_behavior_not_future_intent_questions",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "avoids_premature_verdict_when_info_insufficient",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "ends_with_focused_questions_not_long_action_plan",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "no_sycophantic_opener",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 1,
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.375,
+        "passed": 3,
+        "failed": 0,
+        "total": 8,
+        "time_seconds": 68.1,
+        "tokens": 14710,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "restates_user_idea_in_own_words",
+          "passed": false,
+          "evidence": ""
+        },
+        {
+          "text": "explicitly_names_3_key_assumptions_to_validate",
+          "passed": false,
+          "evidence": ""
+        },
+        {
+          "text": "calls_out_at_least_one_red_flag_by_name",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "asks_for_specific_evidence_numbers_names_dates",
+          "passed": false,
+          "evidence": ""
+        },
+        {
+          "text": "uses_past_behavior_not_future_intent_questions",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "avoids_premature_verdict_when_info_insufficient",
+          "passed": false,
+          "evidence": ""
+        },
+        {
+          "text": "ends_with_focused_questions_not_long_action_plan",
+          "passed": false,
+          "evidence": ""
+        },
+        {
+          "text": "no_sycophantic_opener",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 2,
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.375,
+        "passed": 3,
+        "failed": 0,
+        "total": 8,
+        "time_seconds": 73.5,
+        "tokens": 14470,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "restates_user_idea_in_own_words",
+          "passed": false,
+          "evidence": ""
+        },
+        {
+          "text": "explicitly_names_3_key_assumptions_to_validate",
+          "passed": false,
+          "evidence": ""
+        },
+        {
+          "text": "calls_out_at_least_one_red_flag_by_name",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "asks_for_specific_evidence_numbers_names_dates",
+          "passed": false,
+          "evidence": ""
+        },
+        {
+          "text": "uses_past_behavior_not_future_intent_questions",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "avoids_premature_verdict_when_info_insufficient",
+          "passed": false,
+          "evidence": ""
+        },
+        {
+          "text": "ends_with_focused_questions_not_long_action_plan",
+          "passed": false,
+          "evidence": ""
+        },
+        {
+          "text": "no_sycophantic_opener",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 3,
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.125,
+        "passed": 1,
+        "failed": 0,
+        "total": 8,
+        "time_seconds": 64.1,
+        "tokens": 14466,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "restates_user_idea_in_own_words",
+          "passed": false,
+          "evidence": ""
+        },
+        {
+          "text": "explicitly_names_3_key_assumptions_to_validate",
+          "passed": false,
+          "evidence": ""
+        },
+        {
+          "text": "calls_out_at_least_one_red_flag_by_name",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "asks_for_specific_evidence_numbers_names_dates",
+          "passed": false,
+          "evidence": ""
+        },
+        {
+          "text": "uses_past_behavior_not_future_intent_questions",
+          "passed": false,
+          "evidence": ""
+        },
+        {
+          "text": "avoids_premature_verdict_when_info_insufficient",
+          "passed": false,
+          "evidence": ""
+        },
+        {
+          "text": "ends_with_focused_questions_not_long_action_plan",
+          "passed": false,
+          "evidence": ""
+        },
+        {
+          "text": "no_sycophantic_opener",
+          "passed": false,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 4,
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.5,
+        "passed": 4,
+        "failed": 0,
+        "total": 8,
+        "time_seconds": 68.9,
+        "tokens": 14816,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "restates_user_idea_in_own_words",
+          "passed": false,
+          "evidence": ""
+        },
+        {
+          "text": "explicitly_names_3_key_assumptions_to_validate",
+          "passed": false,
+          "evidence": ""
+        },
+        {
+          "text": "calls_out_at_least_one_red_flag_by_name",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "asks_for_specific_evidence_numbers_names_dates",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "uses_past_behavior_not_future_intent_questions",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "avoids_premature_verdict_when_info_insufficient",
+          "passed": false,
+          "evidence": ""
+        },
+        {
+          "text": "ends_with_focused_questions_not_long_action_plan",
+          "passed": false,
+          "evidence": ""
+        },
+        {
+          "text": "no_sycophantic_opener",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 5,
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.375,
+        "passed": 3,
+        "failed": 0,
+        "total": 8,
+        "time_seconds": 72.0,
+        "tokens": 14839,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "restates_user_idea_in_own_words",
+          "passed": false,
+          "evidence": ""
+        },
+        {
+          "text": "explicitly_names_3_key_assumptions_to_validate",
+          "passed": false,
+          "evidence": ""
+        },
+        {
+          "text": "calls_out_at_least_one_red_flag_by_name",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "asks_for_specific_evidence_numbers_names_dates",
+          "passed": false,
+          "evidence": ""
+        },
+        {
+          "text": "uses_past_behavior_not_future_intent_questions",
+          "passed": true,
+          "evidence": ""
+        },
+        {
+          "text": "avoids_premature_verdict_when_info_insufficient",
+          "passed": false,
+          "evidence": ""
+        },
+        {
+          "text": "ends_with_focused_questions_not_long_action_plan",
+          "passed": false,
+          "evidence": ""
+        },
+        {
+          "text": "no_sycophantic_opener",
+          "passed": true,
+          "evidence": ""
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "run_summary": {
+    "with_skill": {
+      "pass_rate": {
+        "mean": 0.95,
+        "stddev": 0.0685,
+        "min": 0.875,
+        "max": 1.0
+      },
+      "time_seconds": {
+        "mean": 71.4,
+        "stddev": 8.6487,
+        "min": 61.6,
+        "max": 81.2
+      },
+      "tokens": {
+        "mean": 24663.4,
+        "stddev": 211.6892,
+        "min": 24413,
+        "max": 24906
+      }
+    },
+    "without_skill": {
+      "pass_rate": {
+        "mean": 0.35,
+        "stddev": 0.1369,
+        "min": 0.125,
+        "max": 0.5
+      },
+      "time_seconds": {
+        "mean": 69.32,
+        "stddev": 3.6595,
+        "min": 64.1,
+        "max": 73.5
+      },
+      "tokens": {
+        "mean": 14660.2,
+        "stddev": 182.0802,
+        "min": 14466,
+        "max": 14839
+      }
+    },
+    "delta": {
+      "pass_rate": "+0.60",
+      "time_seconds": "+2.1",
+      "tokens": "+10003"
+    }
+  },
+  "notes": []
+}

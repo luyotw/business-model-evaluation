@@ -1,0 +1,22 @@
+{
+  "X": {
+    "challenge": 5,
+    "specificity": 5,
+    "insight": 5,
+    "actionability": 4,
+    "signal_density": 5,
+    "overall": 5,
+    "comment": "結構非常硬：先複述、點出 core bet、三個風險按嚴重度排序、verdict-lite + 4 個鎖死的追問。把『朋友圈 8/10』的三個地雷拆得很乾淨（問未來意圖 vs 過去行為、朋友 bias、vanity metric），並用『Streaks 已拿 Apple Design Award + 還是沒贏』直接戳穿『更簡單』這個偽差異化。對品類結構性問題（vitamin not painkiller、留存個位數、進入門檻低 = 沒 moat）的洞察精準。第一題追問『你自己付過錢嗎』直接戳『你是不是自己的 TA』，非常刁鑽。actionability 略低於 Y 是因為它選擇先收緊證據再開行動方案——但在這個情境（創業者明顯過度自信）反而更負責任。幾乎沒廢話。"
+  },
+  "Y": {
+    "challenge": 4,
+    "specificity": 4,
+    "insight": 4,
+    "actionability": 5,
+    "signal_density": 4,
+    "overall": 4,
+    "comment": "覆蓋面廣：朋友 bias 拆三層、CAC 漏斗算式（10 × 80% × 25% × 15% × 3% ≈ 0.009 個付費）很有畫面感、商業模式表格逐項點問題、三個具體 next step（假 app 測試、TA 收窄、重想差異化）、landing page 廣告 $50-100 預算建議。給出實際數字（$15-40 CAC、$20-30 LTV、$2.99/$19.99 替代定價）跟 4/10 評分都很有用。商業模式表格指出『免費版 3 個習慣已經夠用，付費誘因不足』『統計儀表板用戶要結果不要圖表』很到位。但對『簡單』差異化的反駁不如 X 銳利（沒提 Streaks 已得設計獎這個關鍵反證），結尾留『如果只是練手就做下去』這種折衷出口語氣偏溫和。整體像一份高品質顧問報告，但少了 X 那種把核心 bet 一句話講穿的銳利。"
+  },
+  "winner": "X",
+  "winner_reason": "X 的『core bet』框架把問題壓縮成單一賭注（在紅海 + 低付費品類靠 UI 差異化能否贏），並用 Streaks 已拿 Apple Design Award 的具體事實終結『更簡單就會贏』的幻想，這個關鍵反證 Y 完全沒提。X 的追問也更刁鑽（直接戳『你自己付過錢嗎、你是不是自己的 TA』），verdict 更狠更明確（高風險低潛力 + 預測會自己停止維護），沒有為了禮貌保留退路。Y 在 actionability 與商業模式細節（定價、表格、CAC 算式）上更扎實全面，是更全面的顧問風格；但對一個明顯過度自信的真實創業者，X 把核心結構性問題一刀切開的價值更高。"
+}

@@ -1,0 +1,6 @@
+{
+  "winner": "B",
+  "reason": "B 直接給出可執行的驗證路徑（競品 audit、landing page、waitlist 數字門檻、預付驗證），這位下班做 side project 的工程師時間有限，能立刻照著做。A 雖然問了很好的問題、點出 sample size = 1 的盲點，但停在第一輪 discovery 提問，使用者讀完還不知道下一步要做什麼。B 也誠實點出競爭擁擠、$5 經濟學、CAC 等 A 完全沒提到的關鍵風險。",
+  "A_strengths": "用 Socratic 提問逼使用者用『過去發生過的事』回答而非自我合理化，並精準指出 founder-market fit 的雙面刃。",
+  "B_strengths": "提供完整 Step 0-4 可執行驗證流程、具體數字門檻（600 paying users、100 waitlist）與競品名單，讓時間有限的工程師能立刻行動。"
+}
